@@ -38,4 +38,4 @@ Restart with `mono MCGalaxy.exe`. Your worlds, ranks, player data, and server se
 
 The runtime directory is a clean configuration template, not a used game server. Configure your own server name and administrative settings after building. Do not commit a used runtime or changed property files containing private settings. Keep the full source and license notices available to recipients of compiled distributions.
 
-Keep the package directory structure intact when importing it into Git. The upstream workflows are retained under `source/.github/` for reference; do not move them to the repository root or use upstream release automation without review. The upstream release workflow fetches official binaries, not BEANZMC builds.
+Keep the package directory structure intact when importing it into Git. The upstream workflows are retained under `source/.github/` for reference; do not move them to the repository root or use upstream release automation without review. The upstream release workflow fetches official binaries, not CC4GC builds.

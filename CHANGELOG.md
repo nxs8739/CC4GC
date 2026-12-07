@@ -1,6 +1,6 @@
 # Changelog
 
-This file records BEANZMC milestones. Upstream release histories remain in their original component trees.
+This file records CC4GC milestones. Upstream release histories remain in their original component trees.
 
 ## Beta 2 — HTTPS (December 6, 2026)
 

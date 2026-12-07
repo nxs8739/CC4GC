@@ -1,8 +1,14 @@
-# BEANZMC
+# CC4GC
 
 **Beta 2 — HTTPS | Nintendo GameCube multiplayer network**
 
-BEANZMC is an unofficial, independently maintained GameCube-focused multiplayer network based on ClassiCube and MCGalaxy. It is a technical and educational project focused on practical compatibility, reliability and systems integration. It is not affiliated with or endorsed by the upstream projects, Nintendo, Mojang or Microsoft.
+CC4GC is an unofficial, independently maintained GameCube-focused multiplayer network based on ClassiCube and MCGalaxy. It is a technical and educational project focused on practical compatibility, reliability and systems integration. It is not affiliated with or endorsed by the upstream projects, Nintendo, Mojang or Microsoft.
+
+## Account registration
+
+Before playing online, [create a free CC4GC account](https://master-server-beanzmc.duckdns.org/register).
+
+CC4GC uses a separate account system. Existing ClassiCube.net accounts will not work. **Do not reuse your ClassiCube.net password.**
 
 ## Repository structure
 
@@ -11,7 +17,7 @@ client/       Modified ClassiCube GameCube client, dependencies and build script
 server/       Modified MCGalaxy game server, dependencies and clean runtime template
 LICENSES/     Copies of upstream licenses, credits and attribution
 README.md     Project overview and instructions
-CHANGELOG.md  BEANZMC release history
+CHANGELOG.md  CC4GC release history
 ```
 
 The full upstream source trees are in `client/source/` and `server/source/`. Their package-level build scripts and original directory layouts are retained. The independently operated Python master server, deployment installer and account database are not part of this repository.
@@ -22,7 +28,7 @@ The full upstream source trees are in `client/source/` and `server/source/`. The
 - Account registration: https://master-server-beanzmc.duckdns.org/register
 - Game server heartbeat and authentication service: `https://master-server-beanzmc.duckdns.org/heartbeat`
 
-Client authentication, server discovery and game server heartbeats use HTTPS. Ordinary multiplayer gameplay retains the original unencrypted Minecraft Classic TCP protocol. Independent game servers may register with the master; the server list supports multiple active IPv4/port pairs. Use a BEANZMC account, not your official ClassiCube credentials. Use a disposable, unique password during beta testing.
+Client authentication, server discovery and game server heartbeats use HTTPS. Ordinary multiplayer gameplay retains the original unencrypted Minecraft Classic TCP protocol. Independent game servers may register with the master; the server list supports multiple active IPv4/port pairs. Use a CC4GC account, not your official ClassiCube credentials. Use a disposable, unique password during beta testing.
 
 ## Build the GameCube client
 
@@ -48,7 +54,7 @@ cd server
 bash build.sh
 ```
 
-The wrapper builds the Release/x86 solution and copies the GUI, CLI and core assemblies into `server/runtime/`. The clean runtime template is already configured for the BEANZMC HTTPS master server.
+The wrapper builds the Release/x86 solution and copies the GUI, CLI and core assemblies into `server/runtime/`. The clean runtime template is already configured for the CC4GC HTTPS master server.
 
 To launch the built server from the `server/` directory:
 
@@ -71,7 +77,7 @@ Do not commit private credentials, used runtime data, worlds, logs, databases, T
 
 - [ClassiCube](https://github.com/ClassiCube/ClassiCube): UnknownShadow200 and the ClassiCube contributors.
 - [MCGalaxy](https://github.com/ClassiCube/MCGalaxy): the MCGalaxy contributors and its MCForge/MCLawl heritage.
-- GameCube fork and BEANZMC maintenance: [nxs8739](https://github.com/nxs8739) (BEANZ), including issue identification, requirements, hardware testing, deployment and build validation.
+- GameCube fork and CC4GC maintenance: [nxs8739](https://github.com/nxs8739) (BEANZ), including issue identification, requirements, hardware testing, deployment and build validation.
 - Modifications were developed with AI assistance (ChatGPT), including source analysis, patch implementation and test harnesses.
 
 See [LICENSES/README.md](LICENSES/README.md) for the license index and original attribution. The components retain their respective upstream licenses; there is no blanket replacement license for the combined repository. See [CHANGELOG.md](CHANGELOG.md) for release history.

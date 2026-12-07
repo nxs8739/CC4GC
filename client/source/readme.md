@@ -13,9 +13,9 @@ This is not an official ClassiCube release and is not endorsed by the upstream d
 - Added a per-controller 33 ms stale analog input timeout. Brief transfer interruptions retain the previous reading; longer interruptions neutralize the analog axes until fresh input arrives. Non-transfer errors clear analog input immediately. The change does not clear stale button states.
 - Scoped the modifications to GameCube builds, retaining the upstream behavior in other platform branches.
 
-## BEANZMC Beta 2 HTTPS package
+## CC4GC Beta 2 HTTPS package
 
-This source tree is the BEANZMC variant. Use a BEANZMC account at https://master-server-beanzmc.duckdns.org/register for authenticated play on this network. References to official ClassiCube accounts and releases in the earlier fork and upstream documentation below are retained for context, not as installation instructions for this variant. See the enclosing package README for the build command.
+This source tree is the CC4GC variant. Use a CC4GC account at https://master-server-beanzmc.duckdns.org/register for authenticated play on this network. References to official ClassiCube accounts and releases in the earlier fork and upstream documentation below are retained for context, not as installation instructions for this variant. See the enclosing package README for the build command.
 
 ## Downloads and installation
 

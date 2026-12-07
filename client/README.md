@@ -16,6 +16,6 @@ Launch the new DOL on the GameCube when the HTTPS Beta 2 master and at least one
 
 ## Public source distribution
 
-This package targets BEANZMC, not the official ClassiCube master. Use a BEANZMC account for authenticated play. The upstream source, build files, dependencies and notices are retained. Example credentials in a source comment were replaced with placeholders. No executable behavior was changed by public packaging.
+This package targets CC4GC, not the official ClassiCube master. Use a CC4GC account for authenticated play. The upstream source, build files, dependencies and notices are retained. Example credentials in a source comment were replaced with placeholders. No executable behavior was changed by public packaging.
 
 Keep the package directory structure intact when importing it into Git. The upstream workflows are retained under `source/.github/` for reference; do not move them into the repository root or use upstream release automation without reviewing and adapting it.
