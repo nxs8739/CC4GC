@@ -1,0 +1,22 @@
+# Keep only the clean runtime template under version control.
+# Never commit a runtime used for a live server.
+/runtime/*
+!/runtime/Changelog.txt
+!/runtime/LICENSE.txt
+!/runtime/MySql.Data.dll
+!/runtime/sqlite3_x32.dll
+!/runtime/sqlite3_x64.dll
+!/runtime/properties/
+/runtime/properties/*
+!/runtime/properties/server.properties
+!/runtime/properties/authservices.properties
+*.log
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.pfx
+*.p12
+*.key

@@ -1,0 +1,23 @@
+# Generated wrapper outputs and locally used client data
+/ClassiCube-gc.dol
+/ClassiCube-gc.elf
+/source/ClassiCube-gc.dol
+/source/ClassiCube-gc.elf
+/options.txt
+/texturecache/
+/texpacks/
+/audio/
+/maps/
+/logs/
+/screenshots/
+/fontscache.txt
+*.log
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.pfx
+*.p12
+*.key
