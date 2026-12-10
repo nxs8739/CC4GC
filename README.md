@@ -1,5 +1,7 @@
 # CC4GC
 
+**Original, independently authored CC4GC contributions are licensed under the MIT License. All upstream-derived components retain their respective licenses, copyright notices, and distribution requirements. Modified MCGalaxy distributions remain subject to GPLv3.**
+
 **Beta 2 — HTTPS | Nintendo GameCube multiplayer network**
 
 CC4GC is an unofficial, independently maintained GameCube-focused multiplayer network based on ClassiCube and MCGalaxy. It is a technical and educational project focused on practical compatibility, reliability and systems integration. It is not affiliated with or endorsed by the upstream projects, Nintendo, Mojang or Microsoft.
